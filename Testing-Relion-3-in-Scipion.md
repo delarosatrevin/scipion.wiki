@@ -8,7 +8,7 @@ This branch is based in the latest stable release **v1.2.1 (Claudio)**, so it is
 
 Add my remote from GitHub if you don't already have it, update the info and change to the proper branch.
 ```
-git remote add jmrt    git@github.com:delarosatrevin/scipion.git
+git remote add jmrt https://github.com/delarosatrevin/scipion.git
 git fetch jmrt
 git checkout sdevel-relion3
 ```
