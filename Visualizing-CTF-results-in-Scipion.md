@@ -1,6 +1,6 @@
 After any CTF estimation run, you can click on **Analyze Results** button to visualize resulting parameters and images. 
 
-<img src="images/vctf01.png" width=1000 alt="Project GUI">
+<img src="images/vctf01.png" width=700 alt="Project GUI">
 Figure 1: CTF estimation job in the project GUI.
 
 The following command should be launched in the terminal where Scipion is running.
@@ -20,26 +20,26 @@ _phaseShift _resolution _fitQuality   _micObj._filename --scipion 42332 363
 
 Then, the Showj GUI (a different Java process) should appear:
 
-<img src="images/vctf02.png" width=1000 alt="CTF results display">
+<img src="images/vctf02.png" width=700 alt="CTF results display">
 
 Most of the important columns are shown and some of them can be rendered (e.g Image thumbnail and PSD). You can go to Display -> Columns and change the properties of the columns (Visible, Render, etc). For example, we could remove some of the columns here, as shown below:
 
-<img src="images/vctf03.png" width=500 alt="Changing column properties">
+<img src="images/vctf03.png" width=400 alt="Changing column properties">
 
 
 ### Changing to Gallery mode
 
 We can also change to gallery mode and then only one of the rendered columns (the image thumbnail in this case) will be displayed in a gallery.
 
-<img src="images/vctf05.png" width=1000 alt="Gallery Mode - thumbnails">
+<img src="images/vctf05.png" width=700 alt="Gallery Mode - thumbnails">
 
 We can go to "Display -> Render label" and change what column will be displayed in the Gallery Mode. In the CTF case, it can be also useful to visualize the PSD with Thon rings:
 
-<img src="images/vctf06.png" width=1000 alt="Gallery Mode - psd">
+<img src="images/vctf06.png" width=700 alt="Gallery Mode - psd">
 
 We can also select some labels to be displayed as text together with the image in the gallery (e.g, id, defocus, resolution)
 
-<img src="images/vctf07.png" width=1000 alt="Gallery Mode - psd">
+<img src="images/vctf07.png" width=700 alt="Gallery Mode - psd">
 
 
 ### Plotting values
