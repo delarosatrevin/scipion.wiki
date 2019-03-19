@@ -18,7 +18,19 @@ _micObj.thumbnail._filename _psdFile _micObj.plotGlobal._filename _defocusU _def
 _phaseShift _resolution _fitQuality   _micObj._filename --scipion 42332 363
 ```
 
-Then, the Showj GUI (a different Java process) should appears:
+Then, the Showj GUI (a different Java process) should appear:
 
-<img src="images/vctf02.png" width=1000 alt="Project GUI">
+<img src="images/vctf02.png" width=1000 alt="CTF results display">
 
+Most of the important columns are shown and some of them can be rendered (e.g Image thumbnail and PSD). You can go to Display -> Columns and change the properties of the columns (Visible, Render, etc). For example, we could remove some of the columns here, as shown below:
+
+<img src="images/vctf03.png" width=1000 alt="Changing column properties">
+
+### Changing to Gallery mode
+We can also change to gallery mode and then only one of the rendered columns (the image thumbnail in this case) will be displayed in a gallery.
+
+<img src="images/vctf05.png" width=1000 alt="Gallery Mode - thumbnails">
+
+We can go to Display -> Render and change what column will be displayed in the Gallery Mode. In the CTF case, it can be also useful to visualize the PSD with Thon rings:
+
+<img src="images/vctf06.png" width=1000 alt="Gallery Mode - psd">
