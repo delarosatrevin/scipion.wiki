@@ -1,6 +1,6 @@
 After any CTF estimation run, you can click on **Analyze Results** button to visualize resulting parameters and images. 
 
-<img src="images/vctf01.png" width=700 alt="Project GUI">
+<img src="images/vctf01.png" width=600 alt="Project GUI">
 Figure 1: CTF estimation job in the project GUI.
 
 The following command should be launched in the terminal where Scipion is running.
