@@ -1,7 +1,9 @@
 After any CTF estimation run, you can click on **Analyze Results** button to visualize resulting parameters and images. 
 
 <img src="images/vctf01.png" width=1000 alt="Project GUI">
-Fig1: CTF estimation job in the project GUI.
+Figure 1: CTF estimation job in the project GUI.
+
+The following command should be launched in the terminal where Scipion is running.
 
 ```
 java -Xmx2g -d64 -Djava.library.path=/home/josem/work/development/xmipp-bundle/build/lib 
@@ -15,3 +17,8 @@ _phaseShift _resolution _fitQuality   _micObj._filename --mode metadata --order 
 _micObj.thumbnail._filename _psdFile _micObj.plotGlobal._filename _defocusU _defocusV _defocusAngle _defocusRatio 
 _phaseShift _resolution _fitQuality   _micObj._filename --scipion 42332 363
 ```
+
+Then, the Showj GUI (a different Java process) should appears:
+
+<img src="images/vctf02.png" width=1000 alt="Project GUI">
+
