@@ -1,6 +1,7 @@
-After any CTF estimation run, you can click on **Analyze Results** button and 
+After any CTF estimation run, you can click on **Analyze Results** button to visualize resulting parameters and images. 
 
-![Project GUI](images/vctf01.png)
+<img src="images/vctf01.png" width=1000 alt="Project GUI">
+Fig1: CTF estimation job in the project GUI.
 
 ```
 java -Xmx2g -d64 -Djava.library.path=/home/josem/work/development/xmipp-bundle/build/lib 
