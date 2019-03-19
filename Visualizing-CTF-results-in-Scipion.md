@@ -1,4 +1,6 @@
-After 
+After any CTF estimation run, you can click on **Analyze Results** button and 
+
+![Project GUI](images/vctf01.png)
 
 ```
 java -Xmx2g -d64 -Djava.library.path=/home/josem/work/development/xmipp-bundle/build/lib 
